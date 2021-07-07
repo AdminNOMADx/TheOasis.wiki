@@ -1,0 +1,1 @@
+We hope you enjoy your stay at The Oasis!
